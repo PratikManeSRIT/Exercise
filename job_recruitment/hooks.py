@@ -26,6 +26,12 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/job_recruitment/css/job_recruitment.css"
+app_include_css = [
+    "/assets/job_recruitment/css/employee_ui.css"
+]
+# app_include_js = [
+#     "/assets/job_recruitment/js/job_applicant_webform.js"
+# ]
 # app_include_js = "/assets/job_recruitment/js/job_recruitment.js"
 
 # include js, css files in header of web template
@@ -44,6 +50,10 @@ app_license = "mit"
 
 # include js in doctype views
 # doctype_js = {"doctype" : "public/js/doctype.js"}
+doctype_js = {
+    "Job Applicant": "job_recruitment/custom_script/job_applicant/job_applicant.js",
+    "Employee": "public/js/employee_ui.js"
+}
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}

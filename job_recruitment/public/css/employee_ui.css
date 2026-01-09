@@ -1,0 +1,43 @@
+/* Hide default tabs for Employee */
+[data-doctype="Employee"] .form-tabs {
+    display: none !important;
+}
+
+/* Adjust page content for sidebar */
+[data-doctype="Employee"] .page-content {
+    margin-left: 300px !important;
+    transition: margin-left 0.3s ease;
+}
+
+/* Sidebar scrollbar */
+.custom-employee-sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.custom-employee-sidebar::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.custom-employee-sidebar::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
+
+.custom-employee-sidebar::-webkit-scrollbar-thumb:hover {
+    background: #9ca3af;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .custom-employee-sidebar {
+        position: relative !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    [data-doctype="Employee"] .page-content {
+        margin-left: 0 !important;
+    }
+}
